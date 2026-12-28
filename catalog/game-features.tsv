@@ -141,7 +141,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010046701B488000	SHINOBI: Art of Vengeance	yes	0.2.3		unity	3	Supported		shaders	Adreno 740 (turnip)
 01004680124E6000	Bloodstained: Curse of the Moon 2	yes	0.2.3		custom		Untested		shaders	
 010047000E9AA000	AO Tennis 2	yes	0.2.3		custom		Supported		shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
-010049900F546000	Super Mario 3D All-Stars	yes	0.2.3		custom		Experimental		shaders	Adreno 825 (turnip)
+010049900F546000	Super Mario 3D All-Stars	yes	0.2.3		custom		Experimental		shaders	Adreno 825 (turnip), Adreno 830 (qualcomm)
 010049901D704000	Shin chan: Shiro and the Coal Town	yes	0.2.3		unity	3	Supported		shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
 01004A4010FEA000	Bayonetta 3	yes	0.2.3		custom		Supported		fps,shaders	
 01004AB00A260000	DARK SOULS: REMASTERED	yes	0.2.3		custom		Supported	patches	fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
