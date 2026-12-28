@@ -292,7 +292,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01008C8012920000	Dying Light Platinum Edition	yes	0.2.3		custom		Experimental		fps,shaders	Adreno 830 (turnip)
 01008CB0156BC000	The Legend of Heroes: Trails into Reverie	yes	0.2.3		custom		Untested	patches	shaders	
 01008CF01BAAC000	The Legend of Zelda: Echoes of Wisdom	yes	0.2.3		nintendo		Supported	patches,firmware-fonts	fps,aspect,shaders	
-01008D300C50C000	Super Nintendo Entertainment System - Nintendo Classics	yes	0.2.3		custom		Untested		shaders	
+01008D300C50C000	Super Nintendo Entertainment System - Nintendo Classics	yes	0.2.3		custom		Experimental		shaders	Adreno 825 (turnip)
 01008D4007A1E000	Outlast: Bundle of Terror	yes	0.2.3		custom		Untested	patches	options,shaders	
 01008D7016438000	13 Sentinels: Aegis Rim (Asia)	yes	0.2.3		custom		Experimental		shaders	Adreno 750 (turnip)
 01008D9022462000	The Rogue Prince of Persia	yes	0.2.3		unity	3	Supported		fps,shaders	Adreno 740 (turnip)

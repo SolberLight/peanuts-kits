@@ -467,7 +467,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Super Mario Party Jamboree | `0100965017338000` | Released | 0.2.3 | - | 2 | Supported | - | shaders | Adreno 740 (turnip), Adreno 830 (turnip) |
 | Super Mario RPG | `0100BC0018138000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 830 (turnip), Adreno 740 (turnip) |
 | Super Monkey Ball Banana Rumble | `010031F019294000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| Super Nintendo Entertainment System - Nintendo Classics | `01008D300C50C000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| Super Nintendo Entertainment System - Nintendo Classics | `01008D300C50C000` | Released | 0.2.3 | - | - | Experimental | - | shaders | Adreno 825 (turnip) |
 | SUPER ROBOT WARS 30 (Korean version) | `0100ECB0129BE000` | Released | 0.2.3 | - | - | Untested | - | recommend, shaders | - |
 | SUPER ROBOT WARS X | `010026800E304000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | SUPER ROBOT WARS Y | `010063301BD50000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (qualcomm), Adreno 750 (turnip) |
