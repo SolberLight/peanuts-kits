@@ -186,7 +186,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01005FF002E2A000	Rayman Legends: Definitive Edition	yes	0.2.3		custom		Untested		shaders	
 01006000040C2000	Yoshi's Crafted World	yes	0.2.3		ue4		Supported		fps,shaders,prewarm	Adreno 750 (turnip), Adreno 750 (qualcomm), Adreno 740 (turnip)
 0100606026F12000	FINAL FANTASY RESONANCE	yes	0.2.3		ue4		Supported		fps,aspect,shaders,prewarm	Adreno 650 (turnip)
-010060700AC50000	Marvel Ultimate Alliance 3: The Black Order	yes	0.2.3		custom	2	Supported		recommend,fps,shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
+010060700AC50000	Marvel Ultimate Alliance 3: The Black Order	yes	0.2.3		custom	2	Verified		recommend,fps,shaders	Adreno 740 (qualcomm), Adreno 740 (turnip), Adreno 825 (turnip)
 010060A00B53C000	Broforce	yes	0.2.3		unity		Supported		shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
 010061501E5C4000	Picross -LogiartGrimoire-	yes	0.2.3		custom		Untested		shaders	
 010061D00DB74000	Ori and the Blind Forest: Definitive Edition	yes	0.2.3		unity		Supported		shaders	Adreno 750 (qualcomm), Adreno 750 (turnip)
@@ -455,7 +455,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100D7000C2C6000	Katamari Damacy REROLL	yes	0.2.3		unity		Supported	patches	shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100D7B01AE58000	Picross S＋	yes	0.2.3		custom	2	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100D7C01F254000	DRAGON QUEST I & II HD-2D Remake	yes	0.2.3		ue4		Supported		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 750 (turnip)
-0100D810170D0000	Nine Sols	yes	0.2.3		unity		Supported		recommend,shaders	
+0100D810170D0000	Nine Sols	yes	0.2.3		unity		Supported		recommend,shaders	Adreno 825 (turnip)
 0100D90020486000	Dog Man: Mission Impawsible	yes	0.2.3		unity		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100D9601A994000	One Piece Odyssey Deluxe Edition	yes	0.2.3		ue4		Experimental		fps,shaders	Adreno 740 (turnip)
 0100D9D00EE8C000	Atelier Ayesha: The Alchemist of Dusk DX	yes	0.2.3		custom	3	Experimental		fps,shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
