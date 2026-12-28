@@ -379,7 +379,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100B4001F81C000	Citizen Sleeper 2: Starward Vector	yes	0.2.3		unity		Supported		recommend,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100B41013C82000	Cruis'n Blast	yes	0.2.3		unity		Supported		recommend,shaders	Adreno 740 (turnip)
 0100B4101459A000	Hatsune Miku Logic Paint S	yes	0.2.3		custom		Untested		shaders	
-0100B51020B68000	Terminator 2D: NO FATE	yes	0.2.3		custom		Untested		shaders	
+0100B51020B68000	Terminator 2D: NO FATE	yes	0.2.3		custom		Verified		shaders	Adreno 740 (turnip)
 0100B63016916000	My Time at Sandrock	yes	0.2.3		unity		Supported		fps,aspect,shaders	
 0100B6400CA56000	DAEMON X MACHINA	yes	0.2.3		custom		Untested	patches	fps,shaders	
 0100B6800B5C8000	Graveyard Keeper	yes	0.2.3		custom		Untested		shaders	
