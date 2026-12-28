@@ -13,7 +13,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100092021C80000	Tomb Raider: Definitive Edition	yes	0.2.3		custom		Supported	qcom-push-desc	shaders	Adreno 750 (turnip), Adreno 750 (qualcomm)
 010009E0263CA000	Moomin: Midsummer Madness	yes	0.2.3		unity		Verified		shaders	Adreno 740 (turnip)
 01000B202041A000	Dreadout	yes	0.2.3		unity	3	Verified		shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
-01000BF0152FA000	Zombie Army 4: Dead War	yes	0.2.3		custom	2	Supported	patches	options,recommend,shaders	
+01000BF0152FA000	Zombie Army 4: Dead War	yes	0.2.3		custom	2	1.0.0: Supported, 1.1.0: Untested	patches	options,recommend,shaders	Adreno 735 (turnip)
 01000EA014150000	FINAL FANTASY (Pixel Remaster)	yes	0.2.3		unity		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01000EE010B40000	Piczle Cross Adventure	yes	0.2.3		ue4		Untested		shaders	
 01000F1021FB0000	DRAGON QUEST MONSTERS: The Withered World	yes	0.2.3		ue4		Supported		fps,shaders	Adreno 740 (turnip)

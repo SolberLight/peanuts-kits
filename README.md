@@ -558,7 +558,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Yoru, Tomosu | `0100C2901153C000` | Base game (v0) | Untested | [1.1.4](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100C2901153C000) | Yes |  |
 | Yoshi's Crafted World | `01006000040C2000` | 1.0.1 | Supported | [1.0.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006000040C2000) | No | <a href="https://github.com/999sian"><img src="https://img.shields.io/badge/999sian-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="999sian"></a> |
 | Ys Memoire: The Oath in Felghana | `0100F4001E3A0000` | 1.0.1 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F4001E3A0000) | No |  |
-| Zombie Army 4: Dead War | `01000BF0152FA000` | 1.0.0, 1.1.0 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01000BF0152FA000) | No |  |
+| Zombie Army 4: Dead War | `01000BF0152FA000` | 1.0.0, 1.1.0 | 1.0.0: Supported, 1.1.0: Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01000BF0152FA000) | No |  |
 | Ōkami HD | `0100276009872000` | 1.0.0 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100276009872000) | No | <a href="https://github.com/darth0n3"><img src="https://img.shields.io/badge/darth0n3-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="darth0n3"></a> |
 <!-- games:end -->
 
