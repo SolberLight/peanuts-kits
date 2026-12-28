@@ -126,7 +126,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01003F00163CE000	Batman: Arkham City	yes	0.2.3		custom	3	Verified		fps,shaders	Adreno 735 (qualcomm), Adreno 735 (turnip)
 01003F201C5BA000	Piczle Cross: Story of Seasons	yes	0.2.3		ue4		Untested		shaders	
 01003FC01670C000	13 Sentinels: Aegis Rim	yes	0.2.3		custom		Experimental		shaders	Adreno 740 (turnip)
-01003FD01F22E000	Tales of Berseria Remastered (Asian version)	yes	0.2.3		unity		Untested	patches	shaders	
+01003FD01F22E000	Tales of Berseria Remastered (Asian version)	yes	0.2.3		unity		Supported	patches	shaders	Adreno 830 (turnip)
 010040801A4C8000	Blasphemous 2	yes	0.2.3		unity		Untested		shaders	
 010042000A986000	DRAGON QUEST BUILDERS 2	yes	0.2.3		custom		Untested		shaders	
 0100429011144000	Subnautica	yes	0.2.3		unity		Untested		shaders	

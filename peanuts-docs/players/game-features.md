@@ -476,7 +476,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Taiko Risshiden V DX | `0100346017304000` | Released | 0.2.3 | - | - | Untested | patches | shaders | - |
 | Tales from the Borderlands | `0100F0C011A68000` | Released | 0.2.3 | - | 3 | Untested | - | shaders | - |
 | Tales of Berseria Remastered | `0100C2801F22C000` | Released | 0.2.3 | - | - | Untested | patches | shaders | - |
-| Tales of Berseria Remastered (Asian version) | `01003FD01F22E000` | Released | 0.2.3 | - | - | Untested | patches | shaders | - |
+| Tales of Berseria Remastered (Asian version) | `01003FD01F22E000` | Released | 0.2.3 | - | - | Supported | patches | shaders | Adreno 830 (turnip) |
 | Tales of Eternia Remastered | `010006E0230AC000` | Released | 0.2.3 | - | - | Supported | qcom-push-desc | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Tales of Vesperia: Definitive Edition | `01002C0008E52000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 830 (turnip) |
 | Team Sonic Racing | `010092B0091D0000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 619 (turnip) |
